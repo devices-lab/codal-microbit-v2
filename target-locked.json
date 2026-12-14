@@ -12,6 +12,7 @@
         "CODAL_TIMER_32BIT": 1,
         "CODAL_TIMESTAMP": "uint64_t",
         "CODAL_VERSION": "\"unknown\"",
+        "JACDAC_ENABLED": 0,
         "CONFIG_GPIO_AS_PINRESET": 1,
         "CONFIG_NFCT_PINS_AS_GPIOS": 1,
         "DEVICE_BLE": 1,
@@ -69,6 +70,12 @@
             "name": "codal-microbit-nrf5sdk",
             "type": "git",
             "url": "https://github.com/microbit-foundation/codal-microbit-nrf5sdk"
+        },
+        {
+            "branch": "main",
+            "name": "codal-jacdac",
+            "type": "git",
+            "url": "https://github.com/devices-lab/codal-jacdac"
         }
     ],
     "linker_flags": "-Wl,--no-wchar-size-warning -Wl,--gc-sections -Wl,--wrap,atexit -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=softfp -Wl,--start-group -lstdc++ -lsupc++ -lm -lc -lgcc -lnosys -Wl,--end-group",
